@@ -5,10 +5,10 @@ description: 'Installs shfmt in your GitHub Actions workflows'
 inputs:
   version:
     description: 'Version to install, ex: 3.13.1'
-    default: '3.14.1'
+    default: '3.15.0'
   checksum:
     description: 'SHA256 checksum of download artifact'
-    default: '76e77641faa025814b77f153b29796b8e6fa2fca03e0c76a691608b86c7ea7bf'
+    default: 'f2492d84c0608cccadabf7b1f94f0b669352f17c5d19ecac5f1418b6835f5e41'
 
 runs:
   using: "composite"
